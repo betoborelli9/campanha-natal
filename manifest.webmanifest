@@ -1,0 +1,9 @@
+{
+  "name": "Campanha Natal com Jesus",
+  "short_name": "Natal com Jesus",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#1d5e40",
+  "icons": [{ "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d5e40">
+<title>Campanha Natal com Jesus</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone.svg">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header id="topo">
+  <button id="btnVoltar" class="topo-btn" aria-label="Voltar" hidden>‹</button>
+  <div class="topo-titulo">
+    <strong id="tituloPagina">Natal com Jesus</strong>
+    <small id="subtitulo"></small>
+  </div>
+  <span id="statusRede" class="rede" title="Situação da conexão"></span>
+</header>
+<main id="tela"><p class="centro muted">Carregando…</p></main>
+<nav id="menu" hidden>
+  <a href="#/" data-m="inicio"><span>🏠</span>Início</a>
+  <a href="#/familias" data-m="familias"><span>👪</span>Famílias</a>
+  <a href="#/mapa" data-m="mapa"><span>🗺️</span>Mapa</a>
+  <a href="#/rota" data-m="rota"><span>🚗</span>Rota</a>
+  <a href="#/infortunios" data-m="infortunios"><span>🤲</span>Ocultos</a>
+</nav>
+<div id="aviso" role="status"></div>
+<script src="config.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="app.js"></script>
+</body>
+</html>
