@@ -1,5 +1,5 @@
 // Guarda o app no celular para abrir mesmo sem sinal.
-const CACHE = 'natal-v1';
+const CACHE = 'natal-v2';
 const ARQS = ['./', 'index.html', 'estilo.css', 'app.js', 'config.js', 'icone.svg', 'manifest.webmanifest',
   'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'];
 self.addEventListener('install', e => {
